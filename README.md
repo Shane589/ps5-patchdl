@@ -1,4 +1,4 @@
-<h1 align="center">PatchDL</h1>
+<h1 align="center">PatchDL PATCHED</h1>
 
 <p align="center">
   <img src="docs/images/hero.jpg" alt="PatchDL in a desktop browser, and the Other versions list on a phone" width="900">
